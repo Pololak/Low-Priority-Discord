@@ -1,11 +1,11 @@
 {
-	"geode": "5.10.1",
+	"geode": "6.1.0",
 	"gd": {
-		"win": "2.2081"
+		"win": "2.2091"
 	},
 	"id": "pololak.low-priority-discord",
 	"name": "Low Priority Discord",
-	"version": "v0.0.3",
+	"version": "v0.0.4",
 	"developer": "Pololak",
 	"description": "Automatically set Discord's processes to low priority.",
 	"links": {
